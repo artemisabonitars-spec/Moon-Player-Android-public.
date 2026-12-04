@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon Player · Política de privacidad</title>
+<meta name="description" content="Política de privacidad de Moon Player para Android.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1c1a; --muted: #5d5a54; --line: #e3dfd6; --accent: #5b4bb7; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121216; --fg: #ecebf0; --muted: #a6a4ad; --line: #2b2a33; --accent: #a99cff; --card: #1a1a20; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .5em; padding-top: .6em; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: .95rem; }
+  a { color: var(--accent); }
+  nav.lang { margin: 8px 0 24px; font-size: .95rem; }
+  .resumen { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; }
+  .tabla { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; margin: .6em 0 1em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  section + section { margin-top: 64px; }
+</style>
+</head>
+<body>
+<main>
+
+<section id="es" lang="es">
+<h1>Política de privacidad de Moon Player para Android</h1>
+<p class="muted">Última actualización: 4 de diciembre de 2026</p>
+<nav class="lang"><strong>Español</strong> · <a href="#en">English</a></nav>
+
+<div class="resumen">
+<p><strong>En pocas palabras</strong></p>
+<ul>
+  <li>Moon Player reproduce la música que ya tienes en tu dispositivo. No tiene cuentas, ni anuncios, ni analíticas propias, y quien la desarrolla no tiene servidores que reciban tus datos.</li>
+  <li>Tu biblioteca, playlists, ajustes, letras y estadísticas se guardan solo en tu dispositivo.</li>
+  <li>Para completar portadas, fotos, biografías, créditos y letras, la app consulta servicios públicos con los datos de la canción (título, artista, álbum, duración). Puedes apagarlo en <em>Ajustes › Metadatos en línea</em>.</li>
+  <li>La traducción de letras se hace en el propio teléfono con Google ML Kit, que envía a Google datos técnicos de diagnóstico. Si pones tu propia clave de DeepL, la letra se traduce en DeepL.</li>
+  <li>Nunca se sube tu audio a internet. Solo se copia entre tus propios dispositivos cuando tú sincronizas o envías música a un altavoz de tu red.</li>
+</ul>
+</div>
+
+<h2>1. Quién es responsable</h2>
+<p>Moon Player para Android (en adelante, «la app») la desarrolla Sara Artemisa. Para cualquier pregunta sobre esta política escribe a <a href="mailto:artemisabonitars@gmail.com">artemisabonitars@gmail.com</a>.</p>
+
+<h2>2. Datos que se quedan en tu dispositivo</h2>
+<p>La app guarda en su almacenamiento privado, dentro de tu dispositivo:</p>
+<ul>
+  <li>la biblioteca: rutas de tus carpetas de música, etiquetas de las canciones, portadas y huellas de audio (un resumen de los datos de audio que sirve para no duplicar canciones al sincronizar);</li>
+  <li>tus playlists, la cola, tus etiquetas y el historial y las estadísticas de reproducción;</li>
+  <li>los ajustes, el ecualizador y los perfiles de audio;</li>
+  <li>la información descargada de internet (portadas, fotos y biografías de artistas, créditos, letras y sus traducciones);</li>
+  <li>los dispositivos emparejados para sincronizar.</li>
+</ul>
+<p>Estos datos no se envían a quien desarrolla la app ni a nadie más (salvo lo que explica la sección 3), y no se incluyen en la copia de seguridad en la nube de Android. Se borran al desinstalar la app o al borrar sus datos desde los ajustes de Android.</p>
+
+<h2>3. Datos que salen de tu dispositivo</h2>
+
+<h3>3.1 Metadatos en línea</h3>
+<p>Activados por defecto. Se apagan en <em>Ajustes › Metadatos en línea</em>; apagados, la app no consulta ninguno de estos servicios (tampoco Last.fm ni DeepL). La conexión va cifrada (HTTPS) y se identifica solo como «MoonPlayer» con su número de versión. No se envía tu nombre, ningún identificador tuyo ni del dispositivo, ni el audio.</p>
+<div class="tabla">
+<table>
+  <tr><th>Servicio</th><th>Qué recibe</th><th>Para qué</th></tr>
+  <tr><td><a href="https://musicbrainz.org">MusicBrainz</a> (MetaBrainz Foundation)</td><td>Título del álbum, artista, código de barras si lo tiene y títulos de canciones</td><td>Identificar la edición del álbum, créditos y fechas</td></tr>
+  <tr><td><a href="https://coverartarchive.org">Cover Art Archive</a> (MetaBrainz e Internet Archive)</td><td>El identificador público de la edición en MusicBrainz</td><td>Descargar la portada</td></tr>
+  <tr><td>Wikidata, Wikipedia y Wikimedia Commons (Wikimedia Foundation)</td><td>Nombre del artista o del álbum e idioma de la app</td><td>Fotos de artista, biografías y textos de álbumes</td></tr>
+  <tr><td><a href="https://www.deezer.com">Deezer</a></td><td>Nombre del artista, título del álbum y, a veces, el título de una canción suya</td><td>Foto del artista cuando Wikidata no la tiene, portadas que falten y la lista «Más populares» del perfil de artista</td></tr>
+  <tr><td><a href="https://www.last.fm">Last.fm</a> (solo si la app trae su clave de API o pones la tuya en <em>Ajustes › Metadatos en línea › Avanzado</em>)</td><td>Nombre del artista, título del álbum e idioma de la app</td><td>Biografías y textos de álbum que no tenga Wikipedia, y el orden de «Más populares». No se inicia sesión ni se registra lo que escuchas</td></tr>
+  <tr><td><a href="https://lrclib.net">LRCLIB</a></td><td>Artista, título, álbum y duración de la canción</td><td>Buscar la letra al abrirla</td></tr>
+  <tr><td><a href="https://lrc.red">lrc.red</a> (solo si lo activas; apagado por defecto)</td><td>Artista, título y álbum de la canción</td><td>Letras palabra por palabra</td></tr>
+</table>
+</div>
+<p>Como en cualquier conexión a internet, estos servicios ven la dirección IP desde la que te conectas. Cada uno aplica su propia política de privacidad: <a href="https://metabrainz.org/privacy">MetaBrainz</a>, <a href="https://archive.org/about/terms.php">Internet Archive</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://www.deezer.com/legal/personal-datas">Deezer</a>, <a href="https://www.last.fm/legal/privacy">Last.fm</a>.</p>
+
+<h3>3.2 Traducción de letras (Google ML Kit y DeepL)</h3>
+<p>Solo cuando pulsas el botón de traducir. Sin clave de DeepL, la traducción se hace en el teléfono: el texto de la letra no sale de él. La primera vez, la app descarga de los servidores de Google el modelo del idioma.</p>
+<p>Si pones tu propia clave de API de DeepL (<em>Ajustes › Metadatos en línea</em>; opcional y apagado por defecto), la app envía a <a href="https://www.deepl.com">DeepL</a> el texto de la letra y el idioma de destino, con tu clave, para traducirla. DeepL lo trata según su <a href="https://www.deepl.com/privacy">política de privacidad</a> y las condiciones de tu cuenta. Tu clave se guarda cifrada en el teléfono y solo se envía a DeepL. Si DeepL falla o se acaba tu cuota, traduce el teléfono con ML Kit.</p>
+<p>ML Kit, la biblioteca de Google que traduce, envía a Google datos técnicos para diagnóstico y estadísticas de uso: modelo y fabricante del dispositivo, versión de Android, nombre y versión de la app, un identificador de instalación (no pensado para identificarte a ti ni al dispositivo), métricas de rendimiento, códigos de error y los idiomas de origen y destino. Según Google, estos datos viajan cifrados y no se comparten con terceros. Más información: <a href="https://developers.google.com/ml-kit/android-data-disclosure">divulgación de datos de ML Kit</a> y <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+
+<h3>3.3 Sincronización entre tus dispositivos</h3>
+<p>Mientras la pantalla <em>Sincronizar</em> está abierta, la app se anuncia en tu red local (Wi-Fi) con el nombre del dispositivo para que tus otros dispositivos con Moon Player la encuentren. Para emparejar hace falta un código que ves en ambos. Las canciones y playlists se copian directamente entre tus dispositivos, cifradas (TLS), sin pasar por internet ni por servidores de nadie. Por cable USB, la copia se hace con la PC a través del modo «Transferencia de archivos» de Android.</p>
+
+<h3>3.4 Reproducir en un altavoz o televisor (Google Cast)</h3>
+<p>Si eliges un altavoz o televisor compatible con Google Cast, la app lo busca en tu red local y le entrega por esa red la canción, su portada, sus datos y, si la hay, la letra como subtítulos. El dispositivo receptor y su aplicación los gestiona su fabricante o Google según sus propias políticas.</p>
+
+<h3>3.5 Android y otras apps</h3>
+<p>Como cualquier reproductor, la app publica en Android la canción que suena (título, artista, álbum, portada y posición) para mostrarla en la notificación, la pantalla de bloqueo, los auriculares o el coche. Las apps a las que tú das acceso a las notificaciones o a los controles multimedia (por ejemplo, un «scrobbler» para Last.fm) también pueden leerla y enviarla según sus propias políticas. Moon Player para Android no registra en Last.fm lo que escuchas (no hace «scrobbling»): solo consulta datos públicos de artistas y álbumes como se explica en la sección 3.1.</p>
+
+<h3>3.6 Google Play</h3>
+<p>La compra y la descarga las gestiona Google Play según la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>. Quien desarrolla la app solo recibe de Google informes agregados (por ejemplo, número de instalaciones) y los informes de fallos de las personas que aceptaron compartir datos de diagnóstico en Android.</p>
+
+<h2>4. Permisos</h2>
+<div class="tabla">
+<table>
+  <tr><th>Permiso</th><th>Para qué</th></tr>
+  <tr><td>Música y audio (y almacenamiento en Android 12 o anterior)</td><td>Leer tu música para mostrarla y reproducirla.</td></tr>
+  <tr><td>Fotos e imágenes</td><td>Leer las portadas guardadas como imagen junto a la música (folder.jpg, cover.jpg).</td></tr>
+  <tr><td>Escribir en el almacenamiento (Android 10 o anterior)</td><td>Borrar las canciones que tú eliges y guardar lo que recibes al sincronizar.</td></tr>
+  <tr><td>Acceso a todos los archivos (opcional)</td><td>Leer letras .lrc, hojas CUE y portadas sueltas. Solo si lo concedes en Ajustes.</td></tr>
+  <tr><td>Internet</td><td>Metadatos en línea, letras y descarga de modelos de traducción.</td></tr>
+  <tr><td>Dispositivos USB y ajustes de audio</td><td>Usar tu DAC USB con el driver propio de la app (bit-perfect). Android pide tu permiso para cada DAC.</td></tr>
+  <tr><td>Wi-Fi multicast</td><td>Encontrar tus dispositivos y altavoces en la red local.</td></tr>
+  <tr><td>Dispositivos Bluetooth cercanos (conexión)</td><td>Mostrar el códec y la calidad de tus auriculares Bluetooth conectados. No busca otros dispositivos ni usa tu ubicación.</td></tr>
+  <tr><td>Servicio en primer plano, mantener activo y notificaciones</td><td>Que la música y las sincronizaciones sigan con la pantalla apagada, con su notificación.</td></tr>
+</table>
+</div>
+<p>La app no pide acceso a tu ubicación, contactos, cámara, micrófono, calendario ni cuentas.</p>
+
+<h2>5. Lo que la app no hace</h2>
+<ul>
+  <li>No muestra anuncios ni incluye SDK de publicidad.</li>
+  <li>No incluye analíticas ni rastreadores propios.</li>
+  <li>No vende ni alquila datos.</li>
+  <li>No pide crear una cuenta.</li>
+</ul>
+
+<h2>6. Conservación y borrado</h2>
+<p>Todo lo que guarda la app está en tu dispositivo y lo controlas tú: se borra al desinstalarla o al borrar sus datos. Quien desarrolla la app no conserva datos tuyos, así que no hay nada que borrar de su lado. Lo que reciben los servicios de la sección 3 lo conservan según sus propias políticas.</p>
+
+<h2>7. Niñas y niños</h2>
+<p>La app no está dirigida a menores de 13 años y no recoge a sabiendas datos de menores.</p>
+
+<h2>8. Tus derechos</h2>
+<p>Según donde vivas (por ejemplo, en la Unión Europea, el Reino Unido o países de Latinoamérica con leyes de protección de datos), puedes tener derecho a acceder, corregir, borrar u oponerte al tratamiento de tus datos. Como la app no envía tus datos a quien la desarrolla, la mayoría de esos derechos los ejerces directamente en tu dispositivo (apagando los metadatos en línea o borrando los datos de la app) o ante cada servicio de la sección 3. Para cualquier duda, escribe al correo de contacto.</p>
+
+<h2>9. Cambios</h2>
+<p>Si esta política cambia, se publicará aquí con una nueva fecha. Si el cambio es importante (por ejemplo, un servicio nuevo que reciba datos), se avisará también dentro de la app.</p>
+
+<h2>10. Contacto</h2>
+<p>Sara Artemisa · <a href="mailto:artemisabonitars@gmail.com">artemisabonitars@gmail.com</a></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Moon Player for Android Privacy Policy</h1>
+<p class="muted">Last updated: December 4, 2026</p>
+<nav class="lang"><a href="#es">Español</a> · <strong>English</strong></nav>
+
+<div class="resumen">
+<p><strong>In short</strong></p>
+<ul>
+  <li>Moon Player plays the music you already have on your device. It has no accounts, no ads and no analytics of its own, and its developer runs no servers that receive your data.</li>
+  <li>Your library, playlists, settings, lyrics and statistics stay on your device.</li>
+  <li>To fill in covers, artist photos, biographies, credits and lyrics, the app queries public services with the song's details (title, artist, album, duration). You can turn this off in <em>Settings › Online metadata</em>.</li>
+  <li>Lyrics are translated on the phone itself with Google ML Kit, which sends technical diagnostic data to Google. If you add your own DeepL key, lyrics are translated by DeepL.</li>
+  <li>Your audio is never uploaded to the internet. It is only copied between your own devices when you sync, or to a speaker on your network when you cast.</li>
+</ul>
+</div>
+
+<h2>1. Who is responsible</h2>
+<p>Moon Player for Android (“the app”) is developed by Sara Artemisa. For any question about this policy, write to <a href="mailto:artemisabonitars@gmail.com">artemisabonitars@gmail.com</a>.</p>
+
+<h2>2. Data that stays on your device</h2>
+<p>The app stores the following in its private storage on your device:</p>
+<ul>
+  <li>your library: paths of your music folders, song tags, covers and audio fingerprints (a digest of the audio data used to avoid duplicate songs when syncing);</li>
+  <li>your playlists, queue, your own tags, and play history and statistics;</li>
+  <li>settings, equalizer and audio profiles;</li>
+  <li>information downloaded from the internet (covers, artist photos and biographies, credits, lyrics and their translations);</li>
+  <li>devices paired for syncing.</li>
+</ul>
+<p>This data is not sent to the developer or anyone else (except as described in section 3), and it is excluded from Android cloud backup. It is deleted when you uninstall the app or clear its data in Android settings.</p>
+
+<h2>3. Data that leaves your device</h2>
+
+<h3>3.1 Online metadata</h3>
+<p>On by default. Turn it off in <em>Settings › Online metadata</em>; when it is off, the app does not contact any of these services (nor Last.fm or DeepL). Connections are encrypted (HTTPS) and identify themselves only as “MoonPlayer” with its version number. Your name, any identifier of you or your device, and your audio are never sent.</p>
+<div class="tabla">
+<table>
+  <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+  <tr><td><a href="https://musicbrainz.org">MusicBrainz</a> (MetaBrainz Foundation)</td><td>Album title, artist, barcode if present, and song titles</td><td>Identify the album edition, credits and dates</td></tr>
+  <tr><td><a href="https://coverartarchive.org">Cover Art Archive</a> (MetaBrainz and Internet Archive)</td><td>The public MusicBrainz ID of the edition</td><td>Download the cover</td></tr>
+  <tr><td>Wikidata, Wikipedia and Wikimedia Commons (Wikimedia Foundation)</td><td>Artist or album name and the app language</td><td>Artist photos, biographies and album texts</td></tr>
+  <tr><td><a href="https://www.deezer.com">Deezer</a></td><td>Artist name, album title and sometimes the title of one of their songs</td><td>Artist photo when Wikidata has none, missing covers, and the “Most popular” list on the artist page</td></tr>
+  <tr><td><a href="https://www.last.fm">Last.fm</a> (only if the app ships with its API key or you add yours in <em>Settings › Online metadata › Advanced</em>)</td><td>Artist name, album title and the app language</td><td>Biographies and album texts that Wikipedia lacks, and the order of “Most popular”. It does not sign in or record what you listen to</td></tr>
+  <tr><td><a href="https://lrclib.net">LRCLIB</a></td><td>Artist, title, album and duration of the song</td><td>Find the lyrics when you open them</td></tr>
+  <tr><td><a href="https://lrc.red">lrc.red</a> (only if you turn it on; off by default)</td><td>Artist, title and album of the song</td><td>Word-by-word lyrics</td></tr>
+</table>
+</div>
+<p>As with any internet connection, these services see the IP address you connect from. Each applies its own privacy policy: <a href="https://metabrainz.org/privacy">MetaBrainz</a>, <a href="https://archive.org/about/terms.php">Internet Archive</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://www.deezer.com/legal/personal-datas">Deezer</a>, <a href="https://www.last.fm/legal/privacy">Last.fm</a>.</p>
+
+<h3>3.2 Lyrics translation (Google ML Kit and DeepL)</h3>
+<p>Only when you tap the translate button. Without a DeepL key, translation happens on the phone: the lyrics text never leaves it. The first time, the app downloads the language model from Google's servers.</p>
+<p>If you add your own DeepL API key (<em>Settings › Online metadata</em>; optional and off by default), the app sends the lyrics text and the target language to <a href="https://www.deepl.com">DeepL</a>, with your key, to translate them. DeepL handles them under its <a href="https://www.deepl.com/privacy">privacy policy</a> and the terms of your account. Your key is stored encrypted on the phone and is only sent to DeepL. If DeepL fails or your quota runs out, the phone translates with ML Kit.</p>
+<p>ML Kit, Google's translation library, sends Google technical data for diagnostics and usage statistics: device model and manufacturer, Android version, app package name and version, an installation identifier (not intended to identify you or the device), performance metrics, error codes, and the source and target languages. According to Google, this data is encrypted in transit and not shared with third parties. More: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h3>3.3 Syncing between your devices</h3>
+<p>While the <em>Sync</em> screen is open, the app announces itself on your local (Wi-Fi) network with the device name so your other devices running Moon Player can find it. Pairing requires a code shown on both. Songs and playlists are copied directly between your devices, encrypted (TLS), without going through the internet or anyone's servers. Over a USB cable, the copy is made with the PC through Android's “File transfer” mode.</p>
+
+<h3>3.4 Playing on a speaker or TV (Google Cast)</h3>
+<p>If you pick a Google Cast speaker or TV, the app finds it on your local network and sends it, over that network, the song, its cover, its details and, if available, the lyrics as subtitles. The receiving device and its app are run by their manufacturer or Google under their own policies.</p>
+
+<h3>3.5 Android and other apps</h3>
+<p>Like any music player, the app tells Android what is playing (title, artist, album, cover and position) so it can be shown in the notification, on the lock screen, on headphones or in the car. Apps you grant notification or media-control access (for example, a Last.fm “scrobbler”) can also read it and send it under their own policies. Moon Player for Android does not record what you listen to on Last.fm (no scrobbling): it only looks up public artist and album data as described in section 3.1.</p>
+
+<h3>3.6 Google Play</h3>
+<p>Purchases and downloads are handled by Google Play under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer only receives aggregated reports from Google (such as install counts) and crash reports from people who chose to share diagnostic data in Android.</p>
+
+<h2>4. Permissions</h2>
+<div class="tabla">
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Music and audio (and storage on Android 12 or earlier)</td><td>Read your music to show and play it.</td></tr>
+  <tr><td>Photos and images</td><td>Read cover images stored next to your music (folder.jpg, cover.jpg).</td></tr>
+  <tr><td>Write storage (Android 10 or earlier)</td><td>Delete songs you choose and save what you receive when syncing.</td></tr>
+  <tr><td>All files access (optional)</td><td>Read .lrc lyrics, CUE sheets and loose cover files. Only if you grant it in Settings.</td></tr>
+  <tr><td>Internet</td><td>Online metadata, lyrics and translation model downloads.</td></tr>
+  <tr><td>USB devices and audio settings</td><td>Use your USB DAC with the app's own driver (bit-perfect). Android asks for your permission for each DAC.</td></tr>
+  <tr><td>Wi-Fi multicast</td><td>Find your devices and speakers on the local network.</td></tr>
+  <tr><td>Nearby Bluetooth devices (connect)</td><td>Show the codec and quality of your connected Bluetooth headphones. It does not scan for other devices or use your location.</td></tr>
+  <tr><td>Foreground service, wake lock and notifications</td><td>Keep music and syncs going with the screen off, with their notification.</td></tr>
+</table>
+</div>
+<p>The app does not ask for your location, contacts, camera, microphone, calendar or accounts.</p>
+
+<h2>5. What the app does not do</h2>
+<ul>
+  <li>No ads and no advertising SDKs.</li>
+  <li>No analytics or trackers of its own.</li>
+  <li>No selling or renting of data.</li>
+  <li>No account required.</li>
+</ul>
+
+<h2>6. Retention and deletion</h2>
+<p>Everything the app stores is on your device and under your control: it is deleted when you uninstall the app or clear its data. The developer keeps no data about you, so there is nothing to delete on their side. The services in section 3 keep what they receive under their own policies.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect data from them.</p>
+
+<h2>8. Your rights</h2>
+<p>Depending on where you live (for example the European Union, the United Kingdom or Latin American countries with data protection laws), you may have the right to access, correct, delete or object to the processing of your data. Because the app does not send your data to its developer, you exercise most of these rights directly on your device (by turning off online metadata or clearing the app's data) or with each service in section 3. For any question, write to the contact email.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the new version will be posted here with a new date. Important changes (for example, a new service receiving data) will also be announced in the app.</p>
+
+<h2>10. Contact</h2>
+<p>Sara Artemisa · <a href="mailto:artemisabonitars@gmail.com">artemisabonitars@gmail.com</a></p>
+</section>
+
+</main>
+</body>
+</html>
